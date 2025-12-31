@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f0f14;
+  color: #f5f5f5;
+  text-align: center;
+}
+
+.page {
+  padding-top: 40px;
+}
+
+/* الصور مربعة ونفس القياس */
+.photo {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin: 20px auto;
+  animation: floatSoft 3s ease-in-out infinite;
+}
+
+.photo-landscape {
+  width: 300px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin: 20px auto;
+  animation: floatSoft 3s ease-in-out infinite;
+}
+
+/* حركة بسيطة */
+@keyframes floatSoft {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+/* بوكس النص */
+.text-box {
+  background: #1c1c26;
+  padding: 18px;
+  margin: 20px auto;
+  width: 80%;
+  max-width: 320px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(255,105,180,0.15);
+  font-size: 17px;
+  min-height: 60px;
+}
+
+/* زر الانتقال */
+.btn {
+  display: inline-block;
+  margin-top: 22px;
+  padd
+<script>
+const text = "اكتبي كلام الصفحة هنا";
+const box = document.getElementById("typing");
+let words = text.split(" ");
+let index = 0;
+
+function typeWord() {
+  if (index < words.length) {
+    box.innerHTML += words[index] + " ";
+    index++;
+    setTimeout(typeWord, 350);
+  }
+}
+
+typeWord();
+</script>
